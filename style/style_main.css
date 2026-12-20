@@ -1,0 +1,226 @@
+body { 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    max-width: 850px; 
+    margin: 24px auto; 
+    line-height: 1; 
+    color: #222; 
+    font-size:35px;
+}
+
+.header{
+    height:150px;
+    background-color:#0F766E;
+    width: 100%;
+    position: fixed;
+    top:0;
+    left:0;
+    box-sizing: border-box;
+    color:white;
+    align-items: center;
+    padding: 18px 0 0 75px;
+}
+
+.progress{
+    justify-content: space-between;
+    box-sizing: content-box;
+    display: flex;
+}
+
+.bar{
+    height:10px;
+    width: 30%;
+    background-color: #E2E8F0;
+    border-radius: 20px;
+}
+form{
+    margin-top: 50px;
+}
+.input-box { 
+    width: 100%; 
+    height: 120px;
+    padding: 7px; 
+    box-sizing: border-box; 
+    padding-left: 30px;
+    margin-top: 4px; 
+    font-size: 40px;
+    margin:20px 0;
+    background-color: #F8FAFC;
+    border-radius: 20px;
+    border:2px #CBD5E1 solid;
+}
+
+.input-check{
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-top:10px;
+    align-items: center;
+    accent-color: #0F766E;
+}
+
+button { 
+    height: 80px;
+    padding: 8px 14px; 
+    cursor: pointer; 
+    margin:auto;
+    border-radius: 20px;
+    background-color: #0F766E;
+    border: #F8FAFC;
+    width: 100% ;
+    font-size: 30px;
+    color: white;
+    position: fixed;
+    bottom: 10px;
+    right:10px;
+    left:10px;
+    max-width: 90%;
+}
+
+.main{
+    margin-top:180px;
+    max-height: 1690px;
+}
+
+.info{
+    margin-top:30px;
+    height: 180px;
+    width: 100%;
+}
+
+.table-index {
+  border: 2px solid #99F6E4;
+  background-color: #f0fdfa;
+  width: 100%;
+  border-radius: 20px;
+  box-sizing: border-box;
+  height: 200px;
+}
+
+.table-index th{
+    color:#115E59;
+    font-size: 30px;
+}
+.table-index td{
+    border: 1px solid #99F6E4;
+    text-align: center;
+    color:#1E293B;
+}
+
+.ketentuan{
+    margin-top: 30px;
+    margin-bottom: 450px;
+    background-color: #F8FAFC;
+    border:#CBD5E1 2px solid;
+    width: 100%;
+    height: 150px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    padding-left: 30px;
+    font-size: 25px;
+}
+.hero{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:90%;
+    height:900px;
+    margin: 200px auto;
+    box-sizing: border-box;
+    color: rgb(0, 0, 0);
+}
+
+.jam{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FEF3C7;
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    border: 4px #D97706 solid;
+}
+
+.sesi {
+    margin-top: 90px;
+    background-color: #F8FAFC;
+    width: 100%;
+    border-radius: 20px;
+    box-sizing: border-box;
+    height: 350px;
+    text-align: center;
+    border-radius: 30px;
+    border: 2px #CBD5E1 solid;
+}
+
+.sesi th{
+    font-size: 30px;
+    border: 2px #CBD5E1 solid;
+    border-radius: 20px;
+}
+.sesi td{
+    text-align: center;
+    color:#1E293B;
+}
+
+.sesi-row{
+    display: flex;
+    justify-content: space-between;
+    height: 105px;
+    background-color: #F0FDFA;
+    width: 90%;
+    margin: auto;
+    border: #99F6E4 3px solid;
+}
+
+.hero-registrasi{
+    background-color: #F8FAFC;
+    margin:50px auto;
+    height: 1500px;
+    width: 100%;
+    border:#CBD5E1 4px solid;
+    padding:20px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+.registrasi-header{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    color: rgb(173, 173, 173);
+}
+
+.li-atas{
+    box-sizing: border-box;
+    background-color: #DCFCE7;
+    height: 75px;
+    width: 400px;
+    padding: 20px;
+    font-size: 30px;
+    border-radius: 50px;
+    color:#15803D;
+}
+
+.table-info{
+    width:100%;
+}
+.table-info th{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    background-color: #F0FDFA;
+    height:100px;
+    border:#99F6E4 2px solid;
+    border-radius: 15px;
+    color:#115E59;
+}
+
+.table-info td{
+    justify-content: space-between;
+    display: flex;
+    justify-content: center;
+}
